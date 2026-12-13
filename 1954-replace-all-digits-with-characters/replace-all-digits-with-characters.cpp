@@ -5,6 +5,8 @@ public:
 
         for(int i=0; i<n; i++){
             if(isdigit(s[i])){
+
+                //adding the current integer to the prev index alphabet
                 s[i] = s[i-1] + (s[i]-'0');
             }
         }
